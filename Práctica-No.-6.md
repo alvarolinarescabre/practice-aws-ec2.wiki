@@ -14,7 +14,7 @@ yum -y update
 yum -y install stress
 ```
 
-- Ahora creé una política de ** Simple Scaling** con una alarma de CloudWatch que escalé una sola instancia cuando el CPU alcancé mas de 2% de utilización.
+- Ahora creé una política de **Simple Scaling** con una alarma de CloudWatch que escalé una sola instancia cuando el CPU alcancé mas de 2% de utilización.
 
  - Una vez arriba las dos instancias entrar a una de ellas y utilizar el siguiente comando para forzar el Auto Escalado:
 

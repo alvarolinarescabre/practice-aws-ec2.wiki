@@ -14,3 +14,4 @@ echo "Hola desde $(hostname -f)" > /var/www/html/index.html
 ```
 
 - Accede a la instancia creada mediante el navegador.
+- Eliminar todo.

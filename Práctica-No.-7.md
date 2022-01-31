@@ -1,6 +1,6 @@
 # Práctica No. 7
 
-Creé un AutoScaling Group con un balanceador clásico (ELB) con las siguientes características:
+Creé un Auto Scaling Group con un balanceador (ALB) con las siguientes características:
  
 1. Mínimo 1 instancia
 2. Deseadas 2 instancias

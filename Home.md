@@ -10,4 +10,14 @@
 * [Práctica No. 7](https://github.com/alvarolinarescabre/cice-aws-ec2/wiki/Pr%C3%A1ctica-No.-7)
 * [Práctica No. 8](https://github.com/alvarolinarescabre/cice-aws-ec2/wiki/Pr%C3%A1ctica-No.-8)
 
+## Para entrar en la instancia EC2 SIN llaves SSH, se debe colocar esto en el *user-data*:
+```
+#!/bin/bash
+sed 's/PasswordAuthentication no/PasswordAuthentication yes/' -i /etc/ssh/sshd_config
+systemctl restart sshd
+service sshd restart
+
+echo "password123" | passwd --stdin ec2-user
+```
+
 

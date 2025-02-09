@@ -6,11 +6,13 @@
 
 ```
 #!/bin/bash
+
 yum -y update
 yum -y install httpd
 systemctl start httpd
 systemctl enable httpd
-echo "Hola desde $(hostname -f)" > /var/www/html/index.html
+
+echo "<h1>Hola desde $(hostname -f)</h1>" > /var/www/html/index.html
 ```
 
 - Accede a la instancia creada mediante el navegador.
